@@ -1,0 +1,4 @@
+storePassword=CHANGE_STORE_PASSWORD
+keyPassword=CHANGE_KEY_PASSWORD
+keyAlias=erp
+storeFile=../erp_release.keystore
